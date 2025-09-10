@@ -17,8 +17,8 @@
 
 /* Estilo do formulário permanece quase o mesmo, está ótimo! */
 form {
-  height: 520px;
-  width: 400px;
+  height: 69%;
+  width: 28%;
   background-color: rgba(255, 255, 255, 0.1);
   position: absolute;
   transform: translate(-50%, -50%);
